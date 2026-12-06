@@ -46,11 +46,5 @@
         "key": "key6780",
         "expirydate": "15-06-2025",
         "Allowoffline": false
-    },
-    {
-        "device_id": "device456",
-        "key": "key00890",
-        "expirydate": "15-06-2025",
-        "Allowoffline": false
     }
 ]
